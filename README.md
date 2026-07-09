@@ -22,6 +22,8 @@ A modular Streamlit web app that lets you scrape tweets (using `snscrape`), disp
 
 \- Download results in CSV or JSON format
 
+\- Import a CSV export from Xquik x-twitter-scraper when live scraping is blocked
+
 \- Clean, modular code (`scraper.py`, `db.py`, `exporter.py`, `app.py`)
 
 
@@ -64,6 +66,10 @@ A modular Streamlit web app that lets you scrape tweets (using `snscrape`), disp
 
 &nbsp;   - Click "Scrape" to fetch tweets.
 
+&nbsp;   - Or upload a CSV from
+        [Xquik x-twitter-scraper](https://github.com/Xquik-dev/x-twitter-scraper).
+        The app accepts `content`, `text`, `tweet_text`, `full_text`, or `body`.
+
 &nbsp;   - When results appear, use "Upload to MongoDB" or download as needed.
 
 
@@ -76,10 +82,12 @@ A modular Streamlit web app that lets you scrape tweets (using `snscrape`), disp
 
 \- If unsuccessful, you can demonstrate the other app features using sample (manually created) data.
 
+\- The app keeps the latest result in Streamlit session state, so MongoDB upload
+  and download buttons still work after Streamlit reruns the script.
+
 
 
 \## Structure
-
 
 
 
